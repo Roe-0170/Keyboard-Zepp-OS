@@ -1,6 +1,6 @@
-# 轻记键盘 · 独立演示
+# 键盘
 
-从轻记工程提取的拼音键盘，剥离 store/i18n 依赖后的独立 Zepp OS 小程序。
+Zepp OS 拼音键盘小程序（480 圆屏）。
 
 ## 目录
 
@@ -11,8 +11,7 @@
 | `utils/pinyin-dict.js` | 音节表与词库 |
 | `assets/default.r/image/` | 圆屏贴图：抗锯齿退格键、圆形翻页键（普通/按下态） |
 | `assets/default.s/` | 方屏资源（图标） |
-| `gen_icons.py` / `gen_more.py` | 贴图生成脚本（Pillow，8x 超采样抗锯齿） |
-| `web-preview/index.html` | 浏览器可交互预览（词库已内联，双击即开） |
+| `gen_icons.py` / `gen_more.py` / `gen_app_icon.py` | 贴图/图标生成脚本（Pillow，8x 超采样抗锯齿） |
 
 ## 构建
 
@@ -31,20 +30,10 @@ zeus preview -t "Amazfit GTR 4"     # 生成安装二维码（Zepp App 扫码）
 ## 已知坑（Zepp OS）
 
 - 不要在 `click_func` 里同步 `deleteWidget` 正在派发事件的控件；
-  键盘重建用 `setTimeout(fn, 0)` 延后，文案更新用 `setProperty` 原地改。
+  键盘重建用 `setTimeout(fn, 0)` 延后并去抖，文案更新用 `setProperty` 原地改。
 - app.json 为 configVersion v3；图标需同时放 `assets/default.r/` 与 `assets/default.s/`。
-
-## 网页预览重建
-
-```sh
-cd web-preview && node make-bundles.js && node build.js
-```
 
 ## 词库许可
 
 `utils/pinyin-dict.js` 派生自 [rime-ice](https://github.com/iDvel/rime-ice)（BSD 3-Clause，
 数据参考 CC-CEDICT 等），详见 `LICENSE-DICT`。其余代码可自由使用。
-
-## 在线预览
-
-`web-preview/index.html` 为自包含可交互预览（词库已内联），克隆后直接用浏览器打开即可。

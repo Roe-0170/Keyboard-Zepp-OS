@@ -7,7 +7,7 @@
     "version": { "code": 1, "name": "1.0.0" },
     "icon": "icon.png",
     "vender": "qingji",
-    "description": "轻记键盘独立演示：抗锯齿退格键"
+    "description": "Zepp OS 拼音键盘"
   },
   "permissions": [],
   "runtime": {

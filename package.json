@@ -1,7 +1,7 @@
 {
   "name": "keyboard-demo",
   "version": "1.0.0",
-  "description": "轻记键盘独立演示小程序",
+  "description": "Zepp OS 拼音键盘小程序",
   "devDependencies": {
     "@zeppos/device-types": "^3.0.0"
   }

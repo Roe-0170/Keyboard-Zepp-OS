@@ -2,7 +2,7 @@ import { createWidget, widget, align, text_style, event, prop, deleteWidget, get
 import { px } from '@zos/utils'
 import { candidates } from '../utils/ime'
 
-// 独立键盘演示：无 store/i18n 依赖，退格键使用重绘后的抗锯齿贴图
+// 拼音键盘页：抗锯齿退格/翻页贴图，中英切换
 const TEXT_X = 77
 const TEXT_Y = 92
 const TEXT_W = 330
