@@ -1,0 +1,33 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 20261226,
+    "appName": "键盘",
+    "appType": "app",
+    "version": { "code": 1, "name": "1.0.0" },
+    "icon": "icon.png",
+    "vender": "qingji",
+    "description": "轻记键盘独立演示：抗锯齿退格键"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": { "compatible": "2.0.0", "target": "2.0.0", "minVersion": "2.0" }
+  },
+  "targets": {
+    "default": {
+      "module": {
+        "page": { "pages": ["pages/index"] }
+      },
+      "platforms": [
+        { "st": "r" },
+        { "st": "s" }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "en-US": { "appName": "Keyboard" },
+    "zh-CN": { "appName": "键盘" }
+  },
+  "defaultLanguage": "zh-CN"
+}

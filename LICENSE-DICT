@@ -1,0 +1,15 @@
+拼音词库来源声明 / Dictionary Attribution
+==========================================
+
+utils/pinyin-dict.js 中的音节表与词库数据派生自 rime-ice（雾凇拼音）：
+https://github.com/iDvel/rime-ice
+
+rime-ice 词库以 BSD 3-Clause License 发布，同时其数据参考了
+CC-CEDICT（CC BY-SA 4.0）等开源词典。本仓库保留原始出处声明；
+词库部分的再分发须遵循上述许可条款。
+
+The pinyin syllable table and word dictionary in utils/pinyin-dict.js
+are derived from rime-ice (https://github.com/iDvel/rime-ice),
+licensed under BSD 3-Clause, with data referencing CC-CEDICT
+(CC BY-SA 4.0) and other open dictionaries. Redistribution of the
+dictionary portion must comply with those licenses.
