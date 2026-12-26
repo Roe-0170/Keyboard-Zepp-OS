@@ -1,0 +1,2 @@
+# 词库为生成数据，不计入语言统计
+utils/pinyin-dict.js linguist-generated=true
